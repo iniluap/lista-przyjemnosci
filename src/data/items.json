@@ -1,0 +1,131 @@
+[
+  { "id": "podnos-ciezary", "title": "Podnoś ciężary" },
+  { "id": "rozciagaj-miesnie", "title": "Rozciągaj mięśnie" },
+  { "id": "rob-na-drutach-szydelku", "title": "Rób na drutach / szydełku" },
+  { "id": "cwicz-pilates", "title": "Ćwicz pilates" },
+  { "id": "zapisz-sie-na-kurs", "title": "Zapisz się na kurs" },
+  { "id": "zasadz-rosliny-w-ogrodzie", "title": "Zasadź rośliny w ogrodzie" },
+  { "id": "idz-na-rower", "title": "Idź na rower" },
+  {
+    "id": "wykonaj-prace-na-swiezym-powietrzu",
+    "title": "Wykonaj pracę na świeżym powietrzu"
+  },
+  { "id": "idz-na-piesza-wycieczke", "title": "Idź na pieszą wycieczkę" },
+  {
+    "id": "zapisz-w-dzienniku-co-ci-sie-przydarzylo",
+    "title": "Zapisz w dzienniku co ci się przydarzyło"
+  },
+  { "id": "pojd-na-spacer-do-parku", "title": "Pójdź na spacer do parku" },
+  {
+    "id": "pozycz-psa-i-zabierz-go-na-spacer",
+    "title": "Pożycz psa i zabierz go na spacer"
+  },
+  {
+    "id": "wyjdz-z-domu-i-popatrz-na-chmury",
+    "title": "Wyjdź z domu i popatrz na chmury"
+  },
+  {
+    "id": "wyjdz-z-domu-i-popatrz-na-ptaki-i-inne-zwierzeta",
+    "title": "Wyjdź z domu i popatrz na ptaki i inne zwierzęta"
+  },
+  {
+    "id": "pojd-na-spotkanie-z-przyjaciolka",
+    "title": "Pójdź na spotkanie z przyjaciółką"
+  },
+  { "id": "ucz-sie-nowego-jezyka", "title": "Ucz się nowego języka" },
+  { "id": "zapros-przyjaciol-do-domu", "title": "Zaproś przyjaciół do domu" },
+  { "id": "idz-do-ulubionej-kawiarni", "title": "Idź do ulubionej kawiarni" },
+  {
+    "id": "wyslij-wiadomosc-do-przyjaciol",
+    "title": "Wyślij wiadomość do przyjaciół"
+  },
+  {
+    "id": "stworz-wlasna-strone-aplikacje-internetowa",
+    "title": "Stwórz własną stronę / aplikację internetową"
+  },
+  { "id": "zorganizuj-przyjecie", "title": "Zorganizuj przyjęcie" },
+  { "id": "uloz-duza-ukladanke", "title": "Ułóż dużą układankę" },
+  {
+    "id": "porozmawiaj-z-kims-przez-internet",
+    "title": "Porozmawiaj z kimś przez internet"
+  },
+  {
+    "id": "stan-przy-oknie-i-popatrz-na-zielen",
+    "title": "Stań przy oknie i popatrz na zieleń"
+  },
+  { "id": "idz-na-masaz", "title": "Idź na masaż" },
+  { "id": "owin-sie-kocem", "title": "Owiń się kocem" },
+  { "id": "wloz-miekki-cieply-sweter", "title": "Włóż miękki, ciepły sweter" },
+  { "id": "zrob-sobie-krotka-drzemke", "title": "Zrób sobie krótką drzemkę" },
+  {
+    "id": "rozgrzej-dlonie-o-kubek-herbaty-kawy",
+    "title": "Rozgrzej dłonie o kubek herbaty / kawy"
+  },
+  { "id": "wez-goracy-prysznic", "title": "Weź gorący prysznic" },
+  { "id": "zapal-swiece", "title": "Zapal świecę" },
+  { "id": "pomaluj-sobie-paznokcie", "title": "Pomaluj sobie paznokcie" },
+  {
+    "id": "posluchaj-ulubionego-utworu-z-zamknietymi-oczami",
+    "title": "Posłuchaj ulubionego utworu z zamkniętymi oczami"
+  },
+  { "id": "idz-do-fryzjera", "title": "Idź do fryzjera" },
+  { "id": "uloz-wlosy", "title": "Ułóż włosy" },
+  {
+    "id": "otworz-okno-i-wpusc-swieze-powietrze",
+    "title": "Otwórz okno i wpuść świeże powietrze"
+  },
+  {
+    "id": "wyjdz-z-domu-zeby-posiedziec-na-lawce",
+    "title": "Wyjdź z domu, żeby posiedzieć na ławce"
+  },
+  {
+    "id": "postoj-na-sloncu-z-zamknietymi-oczami",
+    "title": "Postój na słońcu z zamkniętymi oczami"
+  },
+  { "id": "wybierz-sie-na-przejazdzke", "title": "Wybierz się na przejażdżkę" },
+  {
+    "id": "zdejmij-buty-i-poczuj-ziemie-pod-nogami",
+    "title": "Zdejmij buty i poczuj ziemię pod nogami"
+  },
+  {
+    "id": "odwiedz-muzeum-lub-galerie-sztuki",
+    "title": "Odwiedź muzeum lub galerię sztuki"
+  },
+  {
+    "id": "wez-5-glebokich-wdechow-i-przeciagnij-sie",
+    "title": "Weź 5 głębokich wdechów i przeciągnij się"
+  },
+  { "id": "idz-do-kina", "title": "Idź do kina" },
+  {
+    "id": "wsluchaj-sie-w-odglosy-natury",
+    "title": "Wsłuchaj się w odgłosy natury"
+  },
+  { "id": "obejrzyj-smieszny-film", "title": "Obejrzyj śmieszny film" },
+  {
+    "id": "popatrz-na-plynaca-wode-deszcz",
+    "title": "Popatrz na płynącą wodę/deszcz"
+  },
+  { "id": "posluchaj-podcastu", "title": "Posłuchaj podcastu" },
+  {
+    "id": "zapisz-sie-na-ciekawe-zajecia",
+    "title": "Zapisz się na ciekawe zajęcia"
+  },
+  {
+    "id": "poczytaj-ulubiona-ksiazke-czasopismo-lub-wiersz",
+    "title": "Poczytaj ulubioną książkę, czasopismo lub wiersz"
+  },
+  {
+    "id": "idz-do-biblioteki-lub-ksiegarni",
+    "title": "Idź do biblioteki lub księgarni"
+  },
+  {
+    "id": "zagraj-w-planszowke-lub-puzzle",
+    "title": "Zagraj w planszówkę lub puzzle"
+  },
+  { "id": "pograj-w-gry-komputerowe", "title": "Pograj w gry komputerowe" },
+  {
+    "id": "zaplanuj-wycieczke-w-nowe-miejsce",
+    "title": "Zaplanuj wycieczkę w nowe miejsce"
+  },
+  { "id": "graj-na-instrumencie", "title": "Graj na instrumencie" }
+]
