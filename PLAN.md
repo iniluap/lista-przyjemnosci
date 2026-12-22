@@ -5,7 +5,7 @@ A simple, phone-first PWA that holds a list of enjoyable things to do, lets you 
 ## 1. Data & state (localStorage)
 
 - [x] Item list lives in the repo as a static JSON file (`src/data/items.json`), imported directly at build time so it's bundled, offline-ready, and type-checked in TS. Each item has a stable, permanent ID (slug or UUID — never an array index) and a `title`. No add/edit/delete UI; the list is finite and edited in git.
-- [ ] No Pinia yet — add the `pinia` dependency. Store shape: read-only item list from the JSON import, daily tick state, getters for progress / unticked items, actions for `toggle(id)` and reset.
+- [x] No Pinia yet — add the `pinia` dependency. Store shape: read-only item list from the JSON import, daily tick state, getters for progress / unticked items, actions for `toggle(id)` and reset.
 - [ ] Persist only the daily tick state to one versioned localStorage key via a manual `store.$subscribe(...)` (no persistence plugin):
   ```json
   { "v": 1, "day": "2026-12-22", "selected": ["read-book", "short-walk"] }
