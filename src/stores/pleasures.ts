@@ -7,6 +7,15 @@ interface State {
   selectedIds: string[];
 }
 
+export interface PersistedDay {
+  v: number;
+  day: string;
+  selectedIds: string[];
+}
+
+const STORAGE_KEY = 'lista-przyjemnosci:day';
+let dayVersion = 1;
+
 export const usePleasuresStore = defineStore('pleasures', {
   state: (): State => {
     return {
@@ -30,3 +39,32 @@ export const usePleasuresStore = defineStore('pleasures', {
     }
   }
 });
+
+export function loadDay(): PersistedDay | null {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    return raw ? (JSON.parse(raw) as PersistedDay) : null;
+  } catch {
+    return null;
+  }
+}
+
+export function saveDay(state: Pick<State, 'day' | 'selectedIds'>): void {
+  try {
+    const daySnapshot: PersistedDay = {
+      v: dayVersion,
+      day: state.day,
+      selectedIds: [...state.selectedIds]
+    };
+
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(daySnapshot));
+
+    dayVersion++;
+  } catch {
+    console.error('An error occurred when saving data to localStorage.');
+  }
+}
+
+export function startPersistence(store: ReturnType<typeof usePleasuresStore>) {
+  return store.$subscribe((mutation, state) => saveDay(state));
+}
