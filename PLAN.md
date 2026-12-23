@@ -11,7 +11,7 @@ A simple, phone-first PWA that holds a list of enjoyable things to do, lets you 
   { "v": 1, "day": "2026-12-22", "selected": ["read-book", "short-walk"] }
   ```
   `selected` holds only ticked item IDs (absence = not done); `day` is the **local calendar date** (YYYY-MM-DD) the ticks belong to.
-- [ ] Daily reset: "one day" means local calendar time, so ticks reset at local midnight. On load and on `visibilitychange`/`focus`, if the stored `day` differs from today's local date, clear `selected` and update `day`. Don't rely on a `setInterval` alone — mobile browsers throttle/suspend background timers.
+- [x] Daily reset: "one day" means local calendar time, so ticks reset at local midnight. On load and on `visibilitychange`/`focus`, if the stored `day` differs from today's local date, clear `selected` and update `day`. Don't rely on a `setInterval` alone — mobile browsers throttle/suspend background timers.
 - [ ] Handle localStorage failures gracefully (private mode / quota): fall back to in-memory state.
 
 ## 2. Core UI (mobile-first)

@@ -11,4 +11,9 @@ const app = createApp(App);
 app.use(pinia);
 const pleasures = usePleasuresStore();
 startPersistence(pleasures);
+
+// ensure proper state on initial load and PWA revisit
+pleasures.ensureToday();
+document.addEventListener('pageshow', pleasures.ensureToday);
+
 app.mount('#app');

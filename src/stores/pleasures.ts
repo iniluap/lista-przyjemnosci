@@ -33,9 +33,19 @@ export const usePleasuresStore = defineStore('pleasures', {
   },
   actions: {
     toggleId(id: string) {
+      this.ensureToday();
+
       this.selectedIds = this.selectedIds.includes(id)
         ? this.selectedIds.filter((selectedId) => selectedId !== id)
         : [...this.selectedIds, id];
+    },
+    ensureToday() {
+      const today = new Date().toLocaleDateString('pl');
+      if (this.day === today) return;
+
+      this.day = today;
+      this.selectedIds = [];
+      dayVersion = 1;
     }
   }
 });
