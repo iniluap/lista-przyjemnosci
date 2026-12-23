@@ -6,11 +6,11 @@
 </script>
 
 <template>
-  <ul>
+  <ul class="grid-container">
     <li
       v-for="item in items"
       :key="item.id">
-      {{ item.title }}
+      <button>{{ item.title }}</button>
     </li>
   </ul>
 </template>
