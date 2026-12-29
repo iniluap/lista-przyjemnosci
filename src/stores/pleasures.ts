@@ -13,16 +13,8 @@ export interface PersistedDay {
   selectedIds: string[];
 }
 
-const STORAGE_KEY = 'lista-przyjemnosci:day';
-let dayVersion = 1;
-
 export const usePleasuresStore = defineStore('pleasures', {
-  state: (): State => {
-    return {
-      day: new Date().toLocaleDateString('pl'),
-      selectedIds: [] as string[]
-    };
-  },
+  state: createInitialState,
   getters: {
     items(): readonly Item[] {
       return staticItems;
@@ -49,6 +41,23 @@ export const usePleasuresStore = defineStore('pleasures', {
     }
   }
 });
+
+const STORAGE_KEY = 'lista-przyjemnosci:day';
+let dayVersion = 1;
+
+function createInitialState(): State {
+  const today = new Date().toLocaleDateString('pl');
+  const saved = loadDay();
+
+  if (today === saved?.day) {
+    return { day: today, selectedIds: saved.selectedIds };
+  }
+
+  return {
+    day: today,
+    selectedIds: [] as string[]
+  };
+}
 
 export function loadDay(): PersistedDay | null {
   try {
