@@ -42,7 +42,7 @@ export const usePleasuresStore = defineStore('pleasures', {
   }
 });
 
-const STORAGE_KEY = 'lista-przyjemnosci:day';
+export const STORAGE_KEY = 'lista-przyjemnosci:day';
 let dayVersion = 1;
 
 function createInitialState(): State {
@@ -85,5 +85,5 @@ export function saveDay(state: Pick<State, 'day' | 'selectedIds'>): void {
 }
 
 export function startPersistence(store: ReturnType<typeof usePleasuresStore>) {
-  return store.$subscribe((mutation, state) => saveDay(state));
+  return store.$subscribe((_mutation, state) => saveDay(state));
 }
