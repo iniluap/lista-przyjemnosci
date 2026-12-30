@@ -16,7 +16,7 @@ A simple, phone-first PWA that holds a list of enjoyable things to do, lets you 
 
 ## 2. Core UI (mobile-first)
 
-- [ ] Main screen: list of items with big tappable check rows, ticked items visually dimmed/celebrated, progress counter ("3 of 8 enjoyed today").
+- [x] Main screen: list of items with big tappable check rows, ticked items visually dimmed/celebrated, progress counter ("3 of 8 enjoyed today").
 - [ ] Add / edit / delete items (simple modal or inline sheet, big touch targets).
 - [ ] Proposal card: shows the currently suggested item and lets you tick it or shuffle to another.
 - [ ] Empty and "all done" states that feel rewarding.

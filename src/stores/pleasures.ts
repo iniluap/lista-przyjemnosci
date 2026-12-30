@@ -21,6 +21,9 @@ export const usePleasuresStore = defineStore('pleasures', {
     },
     selectedCount(state): number {
       return state.selectedIds.length;
+    },
+    selectedSet(state): ReadonlySet<string> {
+      return new Set(state.selectedIds);
     }
   },
   actions: {
