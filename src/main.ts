@@ -2,6 +2,7 @@ import { createApp } from 'vue';
 import { createPinia } from 'pinia';
 import { usePleasuresStore, startPersistence } from './stores/pleasures.ts';
 
+import './reset.css';
 import './style.css';
 import App from './App.vue';
 
