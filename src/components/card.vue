@@ -27,10 +27,12 @@
     min-height: 6rem;
     padding-inline: 1.5rem;
     text-align: start;
+    border-radius: 1rem;
+    border: none;
+    background: #ffffff;
   }
 
   .selected {
-    background: lightpink;
-    font-weight: bolder;
+    background: var(--gradient-light);
   }
 </style>

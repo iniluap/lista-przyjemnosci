@@ -17,13 +17,12 @@ A simple, phone-first PWA that holds a list of enjoyable things to do, lets you 
 ## 2. Core UI (mobile-first)
 
 - [x] Main screen: list of items with big tappable check rows, ticked items visually dimmed/celebrated, progress counter ("3 of 8 enjoyed today").
-- [ ] Add / edit / delete items (simple modal or inline sheet, big touch targets).
 - [ ] Proposal card: shows the currently suggested item and lets you tick it or shuffle to another.
 - [ ] Empty and "all done" states that feel rewarding.
 
 ## 3. Look & feel
 
-- [ ] Pick a vibrant, non-corporate palette and a friendly rounded typeface; apply via CSS custom properties.
+- [x] Pick a vibrant, non-corporate palette and a friendly rounded typeface; apply via CSS custom properties.
 - [ ] Playful details: bouncy tick animation, confetti/sparkle on completion, soft gradients, card-based layout.
 - [ ] Phone ergonomics: safe-area insets, bottom-anchored add button, `theme-color` matching the design, standalone display mode.
 
@@ -50,5 +49,5 @@ A simple, phone-first PWA that holds a list of enjoyable things to do, lets you 
 
 1. ~~Reset: at local midnight, or exactly 24h after the first open?~~ → Local calendar day; resets at local midnight.
 2. Should proposals prefer unticked items, and exclude ones already ticked today?
-3. Language: Polish, English, or both?
+3. ~~Language: Polish, English, or both?~~
 4. Is the "notify only while the PWA is open/backgrounded" limitation acceptable for v1?
